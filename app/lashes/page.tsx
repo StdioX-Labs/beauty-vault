@@ -28,13 +28,13 @@ const priceJsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'UV Lash Extensions Price in Nairobi – From KES 4,060 | Lashes by Shazz',
+  title: 'Lashes Price in Kenya: UV & Classic Sets | Lashes by Shazz',
   description:
-    'UV lash extensions price list in Nairobi: UV sets from KES 4,060, classic to mega volume from KES 2,900, refills from KES 2,320 (VAT included). The #1 UV lash parlour and trainers in Kenya.',
+    'Lashes price list for Nairobi: UV sets from KES 4,060, classic to mega volume from KES 2,900, refills from KES 2,320, VAT included. The #1 UV lash parlour in Kenya. Book today.',
   alternates: { canonical: `${SITE_URL}/lashes` },
   openGraph: {
-    title: 'UV Lash Extensions Price in Nairobi – From KES 4,060 | Lashes by Shazz',
-    description: 'UV lash extensions in Nairobi: instant curing, no irritation, no fumes and 4 to 6 weeks retention.',
+    title: 'Lashes Price in Kenya: UV & Classic Sets | Lashes by Shazz',
+    description: 'UV lashes from KES 4,060 and classic lashes from KES 2,900 in Nairobi. Instant curing, no fumes, 4 to 6 weeks retention.',
     url: `${SITE_URL}/lashes`,
     siteName: 'Lashes by Shazz',
     locale: 'en_KE',

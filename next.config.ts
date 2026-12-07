@@ -58,6 +58,8 @@ const nextConfig: NextConfig = {
       { source: "/our-services", destination: "/services", permanent: true },
       { source: "/booking-page", destination: "/book", permanent: true },
       { source: "/home", destination: "/", permanent: true },
+      // The safety guide was merged into the older, already-indexed safety post so the two stop competing.
+      { source: "/lash-extension-safety-and-aftercare-guide", destination: "/are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you", permanent: true },
       { source: "/page/:n", destination: "/", permanent: true },
       // /book is the booking page (app/book/page.tsx). /book/<tech or branch> is handled by
       // app/book/[slug]/route.ts, which counts each open first.

@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}/${p.slug}`,
     changeFrequency: 'monthly' as const,
     priority: p.kind === 'service' ? 0.8 : p.kind === 'post' ? 0.6 : 0.7,
-    ...(p.date ? { lastModified: p.date } : {}),
+    ...(p.date ? { lastModified: p.updated ?? p.date } : {}),
   }));
   return [...main, ...old];
 }

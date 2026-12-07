@@ -73,7 +73,7 @@ export default function LashesByShazz() {
                     </h1>
 
                     <p className="text-sm sm:text-base md:text-xl lg:text-2xl text-white/90 max-w-3xl mx-auto leading-relaxed mb-8 sm:mb-12 font-light px-4">
-                        Instant curing, no irritation, no fumes and 4 to 6 weeks retention. Discover UV lashes in Nairobi.
+                        Instant curing, no irritation, no fumes and 4 to 6 weeks retention. UV lashes in Nairobi from KES 4,060, classic lashes from KES 2,900.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center px-4">
