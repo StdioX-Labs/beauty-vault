@@ -13,15 +13,17 @@ export type OldPage = {
   image: string; // hero / Open Graph image in /public
   kind: 'page' | 'service' | 'package' | 'post' | 'category';
   date?: string; // posts only, ISO date
+  updated?: string; // posts only, ISO date of the last real rewrite
+  faq?: boolean; // add FAQPage schema built from the page's "#### question" headings
 };
 
 export const OLD_PAGES: OldPage[] = [
   {
     slug: 'services',
     file: 'services',
-    title: 'Lash Services & Prices in Nairobi – UV Lashes, Refills, Brows | Lashes by Shazz',
+    title: 'Lash & Beauty Prices in Nairobi | Lashes by Shazz',
     description:
-      'UV lashes, lash extensions from KES 2,900, refills, microshading, Peruvian wigs, IV drips and house calls in Nairobi. See prices and book at Hurlingham or CBD.',
+      'Full price list for lashes in Nairobi: classic from KES 2,900, UV lashes from KES 4,060, refills from KES 2,320, microshading KES 15,000 (VAT included). Book today at Hurlingham or CBD.',
     image: '/old-site/services.webp',
     kind: 'page',
   },
@@ -46,9 +48,9 @@ export const OLD_PAGES: OldPage[] = [
   {
     slug: 'contact-us',
     file: 'contact-us',
-    title: 'Lash Techs Near You in Nairobi – Contact & Locations | Lashes by Shazz',
+    title: 'Lash Tech Near You: Hurlingham & CBD | Lashes by Shazz',
     description:
-      'Contact Lashes by Shazz. Hurlingham branch: Silverpool Suite, Jabavu Lane, +254 769 781 771. CBD branch: Absa Towers, Lower Ground (Loita Street), +254 792 066 140.',
+      'Find a lash tech near you in Nairobi. Hurlingham: Silverpool Suite, Jabavu Lane, +254 769 781 771. CBD: Absa Towers, Loita Street, +254 792 066 140. Open 8am to 8pm, Mon to Sat.',
     image: '/old-site/contact-us.webp',
     kind: 'page',
   },
@@ -74,27 +76,27 @@ export const OLD_PAGES: OldPage[] = [
   {
     slug: 'lash-extensions',
     file: 'lash-extensions',
-    title: 'Lash Extensions Price in Nairobi – Classic to Mega Volume from KES 2,900 | Lashes by Shazz',
+    title: 'Lash Extensions Nairobi from KES 2,900 | Lashes by Shazz',
     description:
-      'Lash extensions price in Nairobi: classic KES 2,900, hybrid KES 4,060, volume KES 5,220, mega volume KES 6,380 (VAT included). UV lashes from KES 4,060. Lash techs near you in Hurlingham and CBD.',
+      'Lash extensions in Nairobi: classic KES 2,900, hybrid 4,060, volume 5,220, mega volume 6,380, VAT included. Lash installation by trained techs at Hurlingham and CBD. Book today.',
     image: '/old-site/lash-extensions.webp',
     kind: 'service',
   },
   {
     slug: 'lash-refill-services',
     file: 'lash-refill-services',
-    title: 'Lash Refill Price in Nairobi – From KES 2,320 | Lashes by Shazz',
+    title: 'Lash Refill Nairobi from KES 2,320 | Lashes by Shazz',
     description:
-      'Lash refill price in Nairobi: classic from KES 2,320, UV refills from KES 2,900 (VAT included). Book a refill within 21 days of your last set in Hurlingham or CBD.',
+      'Lash refill price in Nairobi: classic from KES 2,320, UV refills from KES 2,900 (VAT included). Refill within 21 days of your last set. Book today at Hurlingham or CBD.',
     image: '/old-site/lash-refill-services.webp',
     kind: 'service',
   },
   {
     slug: 'microshading',
     file: 'microshading',
-    title: 'Brow Microshading in Nairobi | Lashes by Shazz',
+    title: 'Microshading in Nairobi: KES 15,000 | Lashes by Shazz',
     description:
-      'Semi-permanent microshading for fuller, softly powdered brows that last 1 to 2 years. Brow microshading in Nairobi.',
+      'Brow microshading in Nairobi for KES 15,000, refill KES 7,500 (VAT included). Soft, powdered semi-permanent brows that last 1 to 2 years. Book at Hurlingham or CBD.',
     image: '/old-site/services.webp',
     kind: 'service',
   },
@@ -119,9 +121,9 @@ export const OLD_PAGES: OldPage[] = [
   {
     slug: 'house-calls',
     file: 'house-calls',
-    title: 'Mobile Lash Technician in Nairobi – House Calls | Lashes by Shazz',
+    title: 'Mobile Lash Tech in Nairobi: Lashes at Home | Lashes by Shazz',
     description:
-      'Luxury mobile beauty in Nairobi. Lash extensions and glam at your home, hotel or event with Lashes by Shazz house calls.',
+      'Lash tech near you, at your door. We bring lash extensions, UV lashes and glam to your home, hotel or event anywhere in Nairobi. Bridal and group bookings welcome. Book today.',
     image: '/old-site/contact-us.webp',
     kind: 'service',
   },
@@ -203,24 +205,16 @@ export const OLD_PAGES: OldPage[] = [
     date: '2026-11-04',
   },
   {
-    slug: 'lash-extension-safety-and-aftercare-guide',
-    file: 'lash-extension-safety-and-aftercare-guide',
-    title: 'Are Lash Extensions Safe? Safety and Aftercare Guide for Kenya | Lashes by Shazz',
-    description:
-      'Are lash extensions safe? What causes allergic reactions, infections and lash damage, how to choose a safe lash tech in Nairobi, and a step-by-step aftercare routine for UV and regular lashes.',
-    image: '/old-site/lash-refill-services.webp',
-    kind: 'post',
-    date: '2026-11-24',
-  },
-  {
     slug: 'are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you',
     file: 'are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you',
-    title: 'Are Lash Extensions Dangerous? The Truth Your Salon Isn’t Telling You – Lashes by Shazz',
+    title: 'Are Lash Extensions Dangerous? Risks & How to Stay Safe',
     description:
-      'Are lash extensions safe? What really causes lash damage and allergic reactions, and how to choose a salon that protects your natural lashes.',
+      'Lash extensions are safe when done right. The real risks (allergy, infection, lash loss), warning signs to act on, how to pick a safe lash tech in Nairobi, and aftercare that works.',
     image: '/old-site/are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you.webp',
     kind: 'post',
     date: '2025-04-16',
+    updated: '2026-12-07',
+    faq: true,
   },
   {
     slug: 'budget-vs-luxury-lash-salons-what-you-really-need-to-know-before-booking',

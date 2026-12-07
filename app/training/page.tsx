@@ -9,7 +9,7 @@ import { Breadcrumbs, JsonLd } from '@/lib/seo';
 // Lashes by Shazz Academy. Kept at /training, the old site's training URL.
 // Course details: Lloyd's UV training flyers and the old shop's training products.
 
-const TITLE = 'UV Lash Training & Lash Courses in Nairobi – Lashes by Shazz Academy';
+const TITLE = 'Lash Training in Nairobi from KES 30,000 | Lashes by Shazz';
 const DESCRIPTION =
   'Become a certified lash technician with Lashes by Shazz Academy. Beginner Individual Lashes Course (KES 65,000) and UV Lash Training (KES 30,000, full UV lamp kit included), with live model practice and certification in Nairobi.';
 

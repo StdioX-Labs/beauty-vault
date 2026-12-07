@@ -1,4 +1,6 @@
-# Lash Refill Services
+# Lash Refill Services in Nairobi
+
+**A lash refill starts at KES 2,320 for classic lashes and KES 2,900 for UV classic lashes, VAT included,** when you come back within 21 days. Refills are done at our [Hurlingham](/branches/hurlingham) and [CBD](/branches/cbd) branches.
 
 Lash extensions require routine maintenance to preserve their fullness, shape, and overall appeal. At Lashes by Shazz, we provide professional refill services designed to replace any shed extensions and keep your lashes looking flawless between appointments.
 

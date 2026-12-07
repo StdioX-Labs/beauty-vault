@@ -1,4 +1,6 @@
-# Lash Extensions
+# Lash Extensions in Nairobi
+
+**Lash extensions at Lashes by Shazz start at KES 2,900 for a classic set, VAT included.** Hybrid sets are KES 4,060, volume KES 5,220 and mega volume KES 6,380, and UV lashes start at KES 4,060. Every lash installation is done by a trained lash technician at our [Hurlingham](/branches/hurlingham) or [Nairobi CBD](/branches/cbd) branch, open 8am to 8pm, Monday to Saturday. Looking for a lash tech near you? Book today at the branch closest to you, or ask about [house calls](/house-calls).
 
 At Lashes by Shazz, we specialize in enhancing your natural beauty through expertly crafted lash extension styles. Whether you’re preparing for a special occasion or simply looking to elevate your everyday look, our lash extensions are designed to complement your features and reflect your personal style.
 

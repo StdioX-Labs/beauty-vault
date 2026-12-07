@@ -1,6 +1,8 @@
-# House Calls
+# House Calls: A Mobile Lash Tech in Nairobi
 
 *Luxury Meets Convenience — Glamour Delivered to Your Doorstep*
+
+Need a lash tech near you, without the trip? Our trained lash technicians come to your home, hotel or event in Nairobi for lash extensions, UV lashes, refills and glam. Call +254 769 781 771 or book today.
 
 Your time is precious, and your beauty routine should never feel like a compromise. At Lashes by Shazz, we redefine luxury by bringing the full salon experience to you — whether you’re at home, at a hotel, or preparing for a special event.
 

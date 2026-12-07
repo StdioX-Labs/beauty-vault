@@ -41,7 +41,7 @@ const BRANCHES: Record<string, Branch> = {
     mapQuery: 'Silverpool Suites Jabavu Lane Nairobi',
     ldId: `${SITE_URL}/#hurlingham`,
     techBranch: 2,
-    title: 'Lashes in Hurlingham, Nairobi – UV Lash Techs Near You | Lashes by Shazz',
+    title: 'Lashes in Hurlingham, Nairobi: Book Today | Lashes by Shazz',
     description:
       'Lash extensions and UV lashes in Hurlingham, Nairobi. Silverpool Suite, Jabavu Lane. Open 8am to 8pm Monday to Saturday. UV sets from KES 4,060, classic from KES 2,900. Call +254 769 781 771.',
     h1: 'Lashes in Hurlingham, Nairobi',
@@ -64,7 +64,7 @@ const BRANCHES: Record<string, Branch> = {
     mapQuery: 'Absa Towers Loita Street Nairobi',
     ldId: `${SITE_URL}/#cbd`,
     techBranch: 1,
-    title: 'Lashes in Nairobi CBD – UV Lash Techs Near You | Lashes by Shazz',
+    title: 'Lashes in Nairobi CBD, Absa Towers | Lashes by Shazz',
     description:
       'Lash extensions and UV lashes in Nairobi CBD. Absa Towers, Lower Ground, Loita Street. Open 8am to 8pm Monday to Saturday. UV sets from KES 4,060, classic from KES 2,900. Call +254 792 066 140.',
     h1: 'Lashes in Nairobi CBD',

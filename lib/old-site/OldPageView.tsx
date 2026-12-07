@@ -61,7 +61,7 @@ export function oldPageMetadata(page: OldPage): Metadata {
       locale: 'en_KE',
       type: page.kind === 'post' ? 'article' : 'website',
       images: [{ url: page.image }],
-      ...(page.date ? { publishedTime: page.date } : {}),
+      ...(page.date ? { publishedTime: page.date, modifiedTime: page.updated ?? page.date } : {}),
     },
     twitter: { card: 'summary_large_image', title: page.title, description: page.description, images: [page.image] },
   };
@@ -96,7 +96,7 @@ export default function OldPageView({ page }: { page: OldPage }) {
           description: page.description,
           image: `${SITE_URL}${page.image}`,
           datePublished: page.date,
-          dateModified: page.date,
+          dateModified: page.updated ?? page.date,
           inLanguage: 'en-KE',
           author: { '@type': 'Organization', name: 'Lashes by Shazz', url: SITE_URL },
           publisher: {
@@ -119,10 +119,25 @@ export default function OldPageView({ page }: { page: OldPage }) {
           }
         : null;
 
+  // Posts that opt in also get FAQPage schema from their "#### question" headings.
+  const faqLd =
+    page.faq && page.slug !== 'faq-page'
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faqItems(md).map(({ q, a }) => ({
+            '@type': 'Question',
+            name: q,
+            acceptedAnswer: { '@type': 'Answer', text: a },
+          })),
+        }
+      : null;
+
   return (
     <SiteShell>
       <Breadcrumbs trail={trailOf(page, h1)} />
       {jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />}
+      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <header className="relative min-h-[60vh] flex items-end overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url('${page.image}')` }} />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-[#0a0a0a]" />
@@ -133,7 +148,7 @@ export default function OldPageView({ page }: { page: OldPage }) {
             ) : (
               EYEBROW[page.kind]
             )}
-            {page.date && ` · ${new Date(page.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`}
+            {page.date && ` · ${page.updated ? 'Updated ' : ''}${new Date(page.updated ?? page.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`}
           </p>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight text-white">{h1}</h1>
         </div>

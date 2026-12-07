@@ -8,14 +8,14 @@ import { BOOKING_URL as lashesBookingUrl, SITE_URL } from '@/lib/old-site/pages'
 import { ORG_ID, SAME_AS } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Lashes Nairobi | UV Lashes & Lash Extensions from KES 2,900 | Lashes by Shazz',
+  title: 'Lashes in Nairobi: UV & Lash Extensions | Lashes by Shazz',
   description:
-    'Lash extensions and UV lashes in Nairobi. Prices from KES 2,900 (UV from KES 4,060), VAT included. Lash techs near you at Hurlingham and CBD, open 8am to 8pm Monday to Saturday. Book online.',
+    'UV lashes from KES 4,060 and lash extensions from KES 2,900, VAT included. Lash techs near you in Hurlingham and Nairobi CBD, open 8am to 8pm, Mon to Sat. Book today.',
   alternates: { canonical: SITE_URL },
   openGraph: {
-    title: 'Lashes Nairobi | UV Lashes & Lash Extensions from KES 2,900 | Lashes by Shazz',
+    title: 'Lashes in Nairobi: UV & Lash Extensions | Lashes by Shazz',
     description:
-      'UV lashes, classic to mega volume lash extensions, refills and lash training in Hurlingham and Nairobi CBD.',
+      'UV lashes from KES 4,060 and lash extensions from KES 2,900 at our Hurlingham and Nairobi CBD branches. Book today.',
     url: SITE_URL,
     siteName: 'Lashes by Shazz',
     locale: 'en_KE',
@@ -166,7 +166,7 @@ export default function Home() {
           </div>
 
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 max-w-3xl mx-auto leading-relaxed mb-10 sm:mb-12 font-light px-4">
-            Luxury lash extensions, premium wigs and advanced aesthetic treatments under one roof in Nairobi.
+            UV lashes and lash extensions in Nairobi from KES 2,900, at our Hurlingham and CBD branches. Plus premium wigs and aesthetic treatments under one roof.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center px-4">
@@ -215,7 +215,7 @@ export default function Home() {
               <p className="text-base sm:text-lg text-white/75 leading-relaxed mb-8">
                 We are passionate about enhancing beauty through luxury and precision. Our studio is a haven for Queens
                 who deserve the very best in lash extensions and beauty treatments, using modern lashing techniques
-                and the highest standards of quality.
+                and the highest standards of quality. Book your lash installation today at a branch near you.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
                 <a

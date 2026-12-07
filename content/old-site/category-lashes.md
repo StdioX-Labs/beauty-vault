@@ -1,10 +1,10 @@
 # Lashes Blog: Lash Care Tips and Advice
 
-### [Are Lash Extensions Safe? The Complete Safety and Aftercare Guide](/lash-extension-safety-and-aftercare-guide/)
+### [Are Lash Extensions Dangerous? Risks and How to Stay Safe](/are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you/)
 
-Allergies, infections and lash damage: what really causes them, how to spot a safe lash tech in Nairobi, and a day-by-day aftercare routine that works for UV and regular lashes.
+Short answer: no, not when a trained lash tech does them right. What really causes allergies, infections and lash loss, the warning signs to act on, how to pick a safe lash tech in Nairobi, and an aftercare routine for UV and regular lashes.
 
-[Read More](/lash-extension-safety-and-aftercare-guide/)
+[Read More](/are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you/)
 
 ### [UV Lashes in Kenya: The Complete Guide (Prices, Safety and Aftercare)](/uv-lashes-in-kenya-complete-guide/)
 
@@ -23,12 +23,6 @@ Are UV lashes better than regular lashes, and do they really last longer? An hon
 Who does a UV lashes course, and is it hard to be a UV lash tech? What you learn, what it costs and how to get certified with Lashes by Shazz Academy, the #1 UV lash trainers in Kenya.
 
 [Read More](/how-to-become-a-uv-lash-tech-in-kenya/)
-
-### [Are Lash Extensions Dangerous? The Truth Your Salon Isn’t Telling You](/are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you/)
-
-The Obsession with Lush Lashes Let’s face it—eyelash extensions have taken over the beauty world, and it’s not hard to see why. They give you that wide-awake, fresh-faced, mascara-free glow from the moment you wake up. Whether you’re after a natural flutter or full-on drama, lash extensions make your eyes pop like nothing else. But […]
-
-[Read More](/are-lash-extensions-dangerous-the-truth-your-salon-isnt-telling-you/)
 
 ### [Budget vs. Luxury Lash Salons: What You Really Need to Know Before Booking](/budget-vs-luxury-lash-salons-what-you-really-need-to-know-before-booking/)
 
